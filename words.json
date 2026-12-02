@@ -1261,5 +1261,50 @@
     }
   ],
   "note": "'Due gatti' and 'quattro gatti' literally mean 'two cats' and 'four cats', but figuratively refer to a very small number of people. The numbers are not meant literally. The expression is informal and often carries a humorous, ironic, or slightly dismissive tone, especially when fewer people than expected are present. 'Quattro gatti' is the more established form of the idiom, but 'due gatti' is also commonly used."
+},
+
+{
+  "type": "word",
+  "title": "perfino",
+  "part_of_speech": "adverb",
+  "definition": "Even; used to emphasize something particularly surprising, unexpected, or unlikely.",
+  "examples": [
+    {
+      "it": "Faceva così freddo che perfino il cane voleva restare a casa.",
+      "en": "It was so cold that even the dog wanted to stay home."
+    },
+    {
+      "it": "Perfino sua nonna gli ha detto di trovarsi un lavoro.",
+      "en": "Even his own grandma told him to get a job."
+    },
+    {
+      "it": "Beve il caffè perfino prima di andare a letto.",
+      "en": "She drinks coffee even before going to bed."
+    }
+  ],
+  "note": "'Perfino' is synonymous with 'persino' and often overlaps with 'addirittura' and the emphatic use of 'anche'. It highlights something that goes beyond normal expectations. While 'anche' can simply mean 'also' or 'too', 'perfino' specifically emphasizes the surprising or unexpected nature of what is being mentioned. It is generally placed before the element it emphasizes, as in 'perfino lui' ('even him'), 'perfino oggi' ('even today'), or 'perfino i bambini' ('even the children'). Both 'perfino' and 'persino' are common in everyday Italian and are interchangeable."
 }
+
+{
+  "type": "word",
+  "title": "affinché",
+  "part_of_speech": "conjunction",
+  "definition": "So that, in order that, or in order for; used to introduce the purpose or intended result of an action.",
+  "examples": [
+    {
+      "it": "Parlo lentamente affinché tutti possano capire.",
+      "en": "I speak slowly so that everyone can understand."
+    },
+    {
+      "it": "Ho chiuso la porta affinché nessuno ci disturbasse.",
+      "en": "I closed the door so that nobody would disturb us."
+    },
+    {
+      "it": "Gli abbiamo nascosto le cialde affinché smettesse di bere caffè. Invano.",
+      "en": "We hid his coffee pods so that he would stop drinking coffee. In vain."
+    }
+  ],
+  "note": "'Affinché' introduces a purpose clause and always requires the subjunctive. It is synonymous with 'perché' when the latter expresses purpose rather than cause, but has a slightly more formal or refined tone and makes the intended meaning unambiguous. When the subject of both actions is the same, Italian normally prefers 'per + infinitive', as in 'Studio per migliorare' ('I study in order to improve'). When the subjects are different, 'affinché + subjunctive' is a useful alternative."
+}
+
 ]
