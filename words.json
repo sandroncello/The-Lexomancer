@@ -1220,5 +1220,46 @@
     }
   ],
   "note": "To say that something 'makes sense', use 'avere senso': 'ha senso', 'non ha senso', 'avrebbe senso', etc. 'Senso', much like English 'sense', can also refer to a feeling, impression, or the perception of a physical or psychological sensation. This helps explain 'fare senso': something 'fa senso' when it produces an unpleasant feeling or sensation, especially disgust or revulsion. For example, 'Mi fa senso il sangue' means 'Blood grosses me out'."
+},
+{
+  "type": "expression",
+  "title": "come minimo",
+  "definition": "At least, at the very least, or as a bare minimum; used to emphasize the minimum amount, effort, or consequence expected in a given situation.",
+  "examples": [
+    {
+      "it": "Ci vorranno come minimo due ore.",
+      "en": "It'll take at least two hours."
+    },
+    {
+      "it": "Come minimo potevi avvisarmi!",
+      "en": "The least you could have done was let me know!"
+    },
+    {
+      "it": "Con tutti quei caffè, come minimo non dormirai stanotte.",
+      "en": "With all that coffee, at the very least you won't be sleeping tonight."
+    }
+  ],
+  "note": "'Come minimo' is similar to 'almeno' ('at least'), but is generally more emphatic. It stresses the lowest reasonable estimate, expectation, or consequence, often implying that the actual amount or outcome could be greater. It can also express annoyance or disappointment when someone fails to meet even the most basic expectations. The expression is very common in everyday Italian."
+},
+
+{
+  "type": "idiom",
+  "title": "due / quattro gatti",
+  "definition": "Very few people, hardly anyone, or just a handful of people, often fewer than expected.",
+  "examples": [
+    {
+      "it": "Al suo funerale c'erano quattro gatti, di cui due erano creditori.",
+      "en": "Hardly anyone attended his funeral, and two of them were creditors."
+    },
+    {
+      "it": "Siamo rimasti in due gatti al bar. Perfino il barista vorrebbe andarsene.",
+      "en": "There are barely any of us left at the bar. Even the bartender wants to leave."
+    },
+    {
+      "it": "Si è autoproclamato una rockstar, ma ai suoi concerti ci sono sempre quattro gatti.",
+      "en": "He's a self-proclaimed rock star, but hardly anyone ever comes to his concerts."
+    }
+  ],
+  "note": "'Due gatti' and 'quattro gatti' literally mean 'two cats' and 'four cats', but figuratively refer to a very small number of people. The numbers are not meant literally. The expression is informal and often carries a humorous, ironic, or slightly dismissive tone, especially when fewer people than expected are present. 'Quattro gatti' is the more established form of the idiom, but 'due gatti' is also commonly used."
 }
 ]
