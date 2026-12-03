@@ -1304,6 +1304,33 @@
     }
   ],
   "note": "'Affinché' introduces a purpose clause and always requires the subjunctive. It is synonymous with 'perché' when the latter expresses purpose rather than cause, but has a slightly more formal or refined tone and makes the intended meaning unambiguous. When the subject of both actions is the same, Italian normally prefers 'per + infinitive', as in 'Studio per migliorare' ('I study in order to improve'). When the subjects are different, 'affinché + subjunctive' is a useful alternative."
-}
+},
 
+{
+  "type": "word",
+  "title": "arrangiarsi",
+  "part_of_speech": "pronominal verb",
+  "definition": "To manage, get by, or make do with what is available, often without help from others or despite difficult circumstances.",
+  "examples": [
+    {
+      "it": "Non preoccuparti per me, in qualche modo mi arrangio.",
+      "en": "Don't worry about me, I'll manage somehow."
+    },
+    {
+      "it": "Non avevamo abbastanza soldi per un albergo, quindi ci siamo arrangiati.",
+      "en": "We didn't have enough money for a hotel, so we made do."
+    },
+    {
+      "label": "Arrangiati!",
+      "it": "Hai speso tutti i tuoi soldi in birra? Arrangiati!",
+      "en": "You spent all your money on beer? That's your problem!"
+    },
+  {
+  "label": "Exhortative subjunctive",
+  "it": "Beh, se non vogliono ascoltare, si arrangino!",
+  "en": "Well, if they don't want to listen, let them fend for themselves!"
+}
+  ],
+  "note": "'Arrangiarsi' emphasizes the ability to manage independently, improvise, or make do with limited resources. It is similar to 'cavarsela', but often places more emphasis on resourcefulness and finding a solution without relying on others. It is also very common in commands such as 'Arrangiati!' or 'Arrangiatevi!', meaning 'Figure it out yourself!' or 'You're on your own!'. The exhortative subjunctive can express the same dismissive attitude towards a third person: 'Si arrangi!' or 'Si arrangino!'. Depending on the tone, these expressions can sound playful, irritated, or downright rude. In compound tenses, 'arrangiarsi' takes 'essere'."
+}
 ]
