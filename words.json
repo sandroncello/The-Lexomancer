@@ -1427,5 +1427,26 @@
 }
 ],
 "note": "'Impegnarsi' can mean putting effort and dedication into something or committing oneself to a particular action. The construction 'impegnarsi a + infinitive' expresses a commitment to doing something. The related noun 'impegno' can refer to effort or dedication, as in 'metterci impegno', but also to a commitment, appointment, or obligation, as in 'avere un impegno'. Another common expression is 'prendere un impegno', meaning 'to make a commitment'. In compound tenses, 'impegnarsi' takes 'essere': 'mi sono impegnato/a'."
+},
+
+{
+  "type": "expression",
+  "title": "così così",
+  "definition": "So-so or meh. Used to express a mediocre or lukewarm assessment of something.",
+  "examples": [
+    {
+      "it": "«Come stai?» «Così così, ho dormito poco.»",
+      "en": "\"How are you?\" \"So-so, I didn't sleep much.\""
+    },
+    {
+      "it": "Il film era così così, mi aspettavo di meglio.",
+      "en": "The movie was meh. I expected better."
+    },
+    {
+      "it": "«Com'è andata la partita?» «Così così, 0-0...»",
+      "en": "\"How did the game go?\" \"Meh, 0-0...\""
+    }
+  ],
+  "note": "'Così così' is a common informal expression used to describe something as neither particularly good nor particularly bad. It is especially common as a standalone response to questions about how someone is feeling or how something went. Depending on the tone, it can also suggest mild dissatisfaction or disappointment, similar to English 'meh'. It is synonymous with 'né bene né male' ('neither good nor bad') and can sometimes be used as a diplomatic way of avoiding a more negative judgment."
 }
 ]
