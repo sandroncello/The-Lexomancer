@@ -1398,5 +1398,34 @@
     }
   ],
   "note": "'Convenire' is commonly used to express whether something is worthwhile, advantageous, or advisable, not necessarily in a financial sense. The person who benefits from the action is expressed through an indirect object: 'mi conviene', 'ti conviene', 'gli conviene', etc. It is often followed by an infinitive, as in 'ti conviene aspettare', or by 'che' + subjunctive, as in 'conviene che tu aspetti'. Depending on the context, 'ti conviene' can express friendly advice or even a warning. In a slightly more formal or refined register, 'convenire' can also mean 'to agree', as in 'convengo con te' or 'converrai che...'. The latter is commonly used to anticipate someone's agreement with a statement."
+},
+{
+"type": "word",
+"title": "impegnarsi / impegno",
+"part_of_speech": "pronominal verb / noun (masculine)",
+"definition": "'Impegnarsi' means to make an effort, apply oneself, or commit to doing something. 'Impegno' can mean effort, dedication, commitment, or an obligation.",
+"examples": [
+{
+"label": "impegnarsi",
+"it": "Se ti impegni, vedrai che ce la farai!",
+"en": "If you put in the effort, you'll see that you'll make it!"
+},
+{
+"label": "impegnarsi a + infinitive",
+"it": "Si è impegnato a terminare gli studi entro l'anno.",
+"en": "He committed to finishing his studies by the end of the year."
+},
+{
+"label": "metterci impegno",
+"it": "Vedo che ci hai messo impegno.",
+"en": "I see that you put effort into it."
+},
+{
+"label": "avere un impegno",
+"it": "Mi dispiace, stasera ho già un impegno.",
+"en": "Sorry, I already have plans tonight."
+}
+],
+"note": "'Impegnarsi' can mean putting effort and dedication into something or committing oneself to a particular action. The construction 'impegnarsi a + infinitive' expresses a commitment to doing something. The related noun 'impegno' can refer to effort or dedication, as in 'metterci impegno', but also to a commitment, appointment, or obligation, as in 'avere un impegno'. Another common expression is 'prendere un impegno', meaning 'to make a commitment'. In compound tenses, 'impegnarsi' takes 'essere': 'mi sono impegnato/a'."
 }
 ]
