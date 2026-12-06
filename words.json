@@ -1332,5 +1332,71 @@
 }
   ],
   "note": "'Arrangiarsi' emphasizes the ability to manage independently, improvise, or make do with limited resources. It is similar to 'cavarsela', but often places more emphasis on resourcefulness and finding a solution without relying on others. It is also very common in commands such as 'Arrangiati!' or 'Arrangiatevi!', meaning 'Figure it out yourself!' or 'You're on your own!'. The exhortative subjunctive can express the same dismissive attitude towards a third person: 'Si arrangi!' or 'Si arrangino!'. Depending on the tone, these expressions can sound playful, irritated, or downright rude. In compound tenses, 'arrangiarsi' takes 'essere'."
+},
+
+{
+  "type": "expression",
+  "title": "pazienza!",
+  "definition": "Oh well, never mind, or so be it; used to express acceptance or resignation when something unfortunate happens or things don't go as planned.",
+  "examples": [
+    {
+      "it": "Abbiamo perso il treno! Pazienza, prendiamo il prossimo.",
+      "en": "We missed the train! Oh well, we'll catch the next one."
+    },
+    {
+      "it": "Se non gli sto simpatico, pazienza. Non posso piacere a tutti.",
+      "en": "If he doesn't like me, so be it. I can't please everyone."
+    }
+  ],
+  "note": "'Pazienza' literally means 'patience', but when used as an exclamation, it expresses acceptance or resignation rather than patience itself. It suggests that something cannot be changed or is not worth getting upset about. Depending on the context and tone, it can express mild disappointment, indifference, or calm acceptance. You will also frequently hear 'e pazienza!' or 'vabbè, pazienza!'."
+},
+
+{
+  "type": "word",
+  "title": "affatto",
+  "part_of_speech": "adverb",
+  "definition": "At all; used to reinforce a negation and emphasize that something is not true or does not apply to any degree.",
+  "examples": [
+    {
+      "it": "Non sono affatto stanco.",
+      "en": "I'm not tired at all."
+    },
+    {
+      "it": "Non mi piace affatto il tuo atteggiamento.",
+      "en": "I don't like your attitude at all."
+    },
+    {
+      "it": "«Ti sei pentito di aver lasciato il lavoro?» «Niente affatto!»",
+      "en": "\"Do you regret quitting your job?\" \"Not at all!\""
+    }
+  ],
+  "note": "'Affatto' reinforces a negation, emphasizing that something is not true or does not apply to any degree. The construction 'non... affatto' corresponds to English 'not... at all'. The expressions 'niente affatto' and 'nient'affatto' can also be used on their own as emphatic negative responses, meaning 'Not at all!' or 'Absolutely not!'."
+},
+
+{
+  "type": "word",
+  "title": "convenire",
+  "part_of_speech": "intransitive verb",
+  "definition": "To be worth it, be advantageous, or be in someone's best interest. Often used to suggest the most sensible or practical course of action. It can also mean to agree.",
+  "examples": [
+    {
+      "it": "Ti conviene prenotare in anticipo.",
+      "en": "You'd be better off booking in advance."
+    },
+    {
+      "it": "Non conviene ripararlo, costa meno comprarne uno nuovo.",
+      "en": "It's not worth repairing it, buying a new one costs less."
+    },
+    {
+      "it": "Ti conviene chiedere scusa prima che tua moglie cambi la serratura.",
+      "en": "You'd better apologize before your wife changes the locks."
+    },
+    {
+      "label": "To agree",
+      "it": "Converrai che l'idea è veramente buona.",
+      "en": "You'll surely agree that the idea is really good."
+    }
+  ],
+  "note": "'Convenire' is commonly used to express whether something is worthwhile, advantageous, or advisable, not necessarily in a financial sense. The person who benefits from the action is expressed through an indirect object: 'mi conviene', 'ti conviene', 'gli conviene', etc. It is often followed by an infinitive, as in 'ti conviene aspettare', or by 'che' + subjunctive, as in 'conviene che tu aspetti'. Depending on the context, 'ti conviene' can express friendly advice or even a warning. In a slightly more formal or refined register, 'convenire' can also mean 'to agree', as in 'convengo con te' or 'converrai che...'. The latter is commonly used to anticipate someone's agreement with a statement."
 }
 ]
