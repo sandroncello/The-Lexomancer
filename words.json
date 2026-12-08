@@ -1466,5 +1466,27 @@
     }
   ],
   "note": "'Raga' is a shortened form of 'ragazzi' and is extremely common in informal conversations and on social media, especially among younger people. Like English 'guys', it can be used to address a group regardless of gender. It does not necessarily refer to young people, despite deriving from 'ragazzi'. It is invariable and can be pronounced with stress on either the first syllable ('ràga') or the last syllable ('ragà'), depending on regional and individual usage. You may also encounter the Roman variant 'regà'. It is best avoided in formal contexts."
+},
+
+{
+  "type": "expression",
+  "title": "mi sa",
+  "definition": "I think, I reckon, or I have a feeling; a common colloquial expression used to express an impression, suspicion, or assumption.",
+  "examples": [
+    {
+      "it": "Mi sa che oggi piove.",
+      "en": "I think it's going to rain today."
+    },
+    {
+      "it": "Mi sa che abbiamo sbagliato strada.",
+      "en": "I think we've taken a wrong turn."
+    },
+    {
+      "label": "mi sa di sì / mi sa di no",
+      "it": "«Hai dimenticato le chiavi?» «Mi sa di sì...»",
+      "en": "\"Did you forget your keys?\" \"I think so...\""
+    }
+  ],
+  "note": "'Mi sa che...' is extremely common in spoken Italian and expresses an impression or assumption, often based on intuition or available evidence. It is similar to 'credo che' or 'penso che', but is more colloquial. Unlike these expressions, 'mi sa che' is not followed by the subjunctive. The shorter expressions 'mi sa di sì' and 'mi sa di no' are commonly used as standalone responses, meaning 'I think so' and 'I don't think so'."
 }
 ]
