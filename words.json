@@ -1448,5 +1448,23 @@
     }
   ],
   "note": "'Così così' is a common informal expression used to describe something as neither particularly good nor particularly bad. It is especially common as a standalone response to questions about how someone is feeling or how something went. Depending on the tone, it can also suggest mild dissatisfaction or disappointment, similar to English 'meh'. It is synonymous with 'né bene né male' ('neither good nor bad') and can sometimes be used as a diplomatic way of avoiding a more negative judgment."
+},
+
+{
+  "type": "word",
+  "title": "raga",
+  "part_of_speech": "noun (informal, shortened form)",
+  "definition": "Guys, folks, or everyone; an informal shortened form of 'ragazzi', commonly used to address a group of people.",
+  "examples": [
+    {
+      "it": "Raga, che facciamo stasera?",
+      "en": "Guys, what are we doing tonight?"
+    },
+    {
+      "it": "Raga, ma sono l'unico a non aver capito niente?",
+      "en": "Guys, am I the only one who didn't understand a thing?"
+    }
+  ],
+  "note": "'Raga' is a shortened form of 'ragazzi' and is extremely common in informal conversations and on social media, especially among younger people. Like English 'guys', it can be used to address a group regardless of gender. It does not necessarily refer to young people, despite deriving from 'ragazzi'. It is invariable and can be pronounced with stress on either the first syllable ('ràga') or the last syllable ('ragà'), depending on regional and individual usage. You may also encounter the Roman variant 'regà'. It is best avoided in formal contexts."
 }
 ]
