@@ -1488,5 +1488,17 @@
     }
   ],
   "note": "'Mi sa che...' is extremely common in spoken Italian and expresses an impression or assumption, often based on intuition or available evidence. It is similar to 'credo che' or 'penso che', but is more colloquial. Unlike these expressions, 'mi sa che' is not followed by the subjunctive. The shorter expressions 'mi sa di sì' and 'mi sa di no' are commonly used as standalone responses, meaning 'I think so' and 'I don't think so'."
+},
+{
+  "type": "expression",
+  "title": "buono a sapersi",
+  "definition": "Good to know. Use this expression when someone tells you something useful or something you didn't know before.",
+  "examples": [
+    {
+      "it": "«Il supermercato chiude alle 22.» «Ah, buono a sapersi!»",
+      "en": "\"The supermarket closes at 10 pm.\" \"Oh, good to know!\""
+    }
+  ],
+  "note": "Just like 'good to know' in English, you can also use 'buono a sapersi' ironically, depending on your tone and the situation. If you're wondering why we say 'sapersi' rather than simply 'sapere', the 'si' here has a passive function."
 }
 ]
